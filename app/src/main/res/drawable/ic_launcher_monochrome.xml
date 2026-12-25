@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The monochrome layer, for themed icons. Every shape is one solid tone;
+     the system replaces this colour with a tone taken from the wallpaper. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+        <path android:pathData="M54.00,27.00 A27.00,27.00 0 0 1 77.84,66.68 L67.83,61.35 A15.66,15.66 0 0 0 54.00,38.34 Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M75.84,69.87 A27.00,27.00 0 0 1 31.10,68.31 L40.72,62.30 A15.66,15.66 0 0 0 66.67,63.20 Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M29.33,64.98 A27.00,27.00 0 0 1 50.24,27.26 L51.82,38.49 A15.66,15.66 0 0 0 39.69,60.37 Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M41.58,54.00 a12.42,12.42 0 1,0 24.84,0 a12.42,12.42 0 1,0 -24.84,0 Z" android:fillColor="#FFFFFF" />
+</vector>
